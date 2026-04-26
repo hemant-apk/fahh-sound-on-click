@@ -16,7 +16,7 @@ Since this is an unpacked extension, you can easily install it locally in Google
 1. Open Google Chrome and navigate to `chrome://extensions/`.
 2. Turn on **Developer mode** using the toggle switch in the top right corner.
 3. Click the **Load unpacked** button in the top left.
-4. Select the unzipped folder.
+4. Select the folder containing the extension files (the folder containing the `manifest.json` file).
 5. The extension is now installed! You can pin it to your toolbar for easy access.
 
 ## File Structure
